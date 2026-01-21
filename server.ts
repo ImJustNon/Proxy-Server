@@ -29,20 +29,13 @@ const mappings = [
     //     listenPort: 80, 
     //     targetPort: 4840
     // },
-    {
-        name: "Discord_Bot_API",
+    { 
+        name: "minio",
         protocols: ["http"], 
         host: "nonandchain.thddns.net",
         listenPort: 80, 
-        targetPort: 4849
+        targetPort: 4844
     },
-    {
-        name: "Remote_Desktop",
-        protocols: ["tcp", "udp"], 
-        host: "nonandchain.thddns.net",
-        listenPort: 3389, 
-        targetPort: 4848
-    }
 ];
 
 function createSocketIoProxy(name: string, host: string, listenPort: number, targetPort: number){
